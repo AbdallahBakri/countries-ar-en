@@ -1,0 +1,976 @@
+{
+  "countries": [
+    {
+      "en": "Afghanistan",
+      "ar": "افغانستان"
+    },
+    {
+      "en": "Albania",
+      "ar": "البانيا"
+    },
+    {
+      "en": "Algeria",
+      "ar": "الجزائر"
+    },
+    {
+      "en": "American Samoa",
+      "ar": "ساموا الأميركية"
+    },
+    {
+      "en": "Andorra",
+      "ar": "اندورا"
+    },
+    {
+      "en": "Angola",
+      "ar": "انجوليا"
+    },
+    {
+      "en": "Anguilla",
+      "ar": "أنجيلا"
+    },
+    {
+      "en": "Antarctica",
+      "ar": "الأنترتيكا"
+    },
+    {
+      "en": "Antigua and Barbuda",
+      "ar": "انتيغويا"
+    },
+    {
+      "en": "Argentina",
+      "ar": "الارجنتين"
+    },
+    {
+      "en": "Armenia",
+      "ar": "ارمينيا"
+    },
+    {
+      "en": "Aruba",
+      "ar": "أروبا"
+    },
+    {
+      "en": "Australia",
+      "ar": "استراليا"
+    },
+    {
+      "en": "Austria",
+      "ar": "النمسا"
+    },
+    {
+      "en": "Azerbaijan",
+      "ar": "اذربيجان"
+    },
+    {
+      "en": "BAHAMAS",
+      "ar": "جزر البهامس"
+    },
+    {
+      "en": "BAHRAIN",
+      "ar": "البحرين"
+    },
+    {
+      "en": "BANGLADESH",
+      "ar": "بنغلادش"
+    },
+    {
+      "en": "BARBADOS",
+      "ar": "بربادوس"
+    },
+    {
+      "en": "BELARUS",
+      "ar": "بيلاروس"
+    },
+    {
+      "en": "BELGIUM",
+      "ar": "بلجيكا"
+    },
+    {
+      "en": "BELIZE",
+      "ar": "بليز"
+    },
+    {
+      "en": "BENIN",
+      "ar": "بنين"
+    },
+    {
+      "en": "BERMUDA",
+      "ar": "برمودا"
+    },
+    {
+      "en": "BHUTAN",
+      "ar": "بوتان"
+    },
+    {
+      "en": "BOLIVIA",
+      "ar": "بوليفيا"
+    },
+    {
+      "en": "BOSNIA AND HERZEGOVINA",
+      "ar": "البوسنه والهرسك"
+    },
+    {
+      "en": "BOTSWANA",
+      "ar": "بتسوانيا"
+    },
+    {
+      "en": "Bouvet Island",
+      "ar": "جزيرة بوفيت"
+    },
+    {
+      "en": "BRAZIL",
+      "ar": "البرازيل"
+    },
+    {
+      "en": "British Indian Ocean Territory",
+      "ar": "أرض م. الهندي البريطانية"
+    },
+    {
+      "en": "BRUNEI DARUSSALAM",
+      "ar": "بروناي"
+    },
+    {
+      "en": "BULGARIA",
+      "ar": "بلغاريا"
+    },
+    {
+      "en": "BURKINA FASO",
+      "ar": "بوركينا فاسو"
+    },
+    {
+      "en": "BURUNDI",
+      "ar": "بوروندي"
+    },
+    {
+      "en": "CAMBODIA",
+      "ar": "كمبوديا"
+    },
+    {
+      "en": "CAMEROON",
+      "ar": "الكاميرون"
+    },
+    {
+      "en": "CANADA",
+      "ar": "كندا"
+    },
+    {
+      "en": "Cape Verde",
+      "ar": "كابو فيردي"
+    },
+    {
+      "en": "CAYMAN ISLANDS",
+      "ar": "جزر كايمن"
+    },
+    {
+      "en": "CENTRAL AFRICAN REPUBLIC",
+      "ar": "افريقيا الوسطى"
+    },
+    {
+      "en": "CHAD",
+      "ar": "تشاد"
+    },
+    {
+      "en": "CHILE",
+      "ar": "تشيلي"
+    },
+    {
+      "en": "CHINA",
+      "ar": "الصين"
+    },
+    {
+      "en": "Christmas Island",
+      "ar": "جزيرة كريسماس"
+    },
+    {
+      "en": "Cocos (Keeling) Islands",
+      "ar": "جزر الكوكوس (كيلينغ)"
+    },
+    {
+      "en": "COLOMBIA",
+      "ar": "كولومبيا"
+    },
+    {
+      "en": "COMOROS",
+      "ar": "جزر القمر"
+    },
+    {
+      "en": "CONGO",
+      "ar": "كونغو"
+    },
+    {
+      "en": "Congo, The Democratic Republic",
+      "ar": "جمهورية الكونغو الديمقراطية"
+    },
+    {
+      "en": "COOK ISLANDS",
+      "ar": "جزر كوك"
+    },
+    {
+      "en": "COSTA RICA",
+      "ar": "كوستاريكا"
+    },
+    {
+      "en": "COTE D'IVOIRE",
+      "ar": "ساحل العاج"
+    },
+    {
+      "en": "CROATIA",
+      "ar": "كرواتيا"
+    },
+    {
+      "en": "CUBA",
+      "ar": "كوبا"
+    },
+    {
+      "en": "CYPRUS",
+      "ar": "قبرص"
+    },
+    {
+      "en": "CZECH REPUBLIC",
+      "ar": "التشيك"
+    },
+    {
+      "en": "DENMARK",
+      "ar": "الدانمارك"
+    },
+    {
+      "en": "DJIBOUTI",
+      "ar": "جيبوتي"
+    },
+    {
+      "en": "DOMINICA",
+      "ar": "الدومينيكا"
+    },
+    {
+      "en": "DOMINICAN REPUBLIC",
+      "ar": "الدومنيكان"
+    },
+    {
+      "en": "East Timor",
+      "ar": "تيمور الشرقية"
+    },
+    {
+      "en": "ECUADOR",
+      "ar": "الاكوادور"
+    },
+    {
+      "en": "Egypt",
+      "ar": "مصر"
+    },
+    {
+      "en": "EL SALVADOR",
+      "ar": "السلفادور"
+    },
+    {
+      "en": "EQUATORIAL GUINEA",
+      "ar": "غينيا الاستوائية"
+    },
+    {
+      "en": "ERITREA",
+      "ar": "أريتريا"
+    },
+    {
+      "en": "ESTONIA",
+      "ar": "استونيا"
+    },
+    {
+      "en": "ETHIOPIA",
+      "ar": "أثيوبيا"
+    },
+    {
+      "en": "FALKLAND ISLANDS (MALVINAS)",
+      "ar": "جزر فوكلاند (مالفيناس)"
+    },
+    {
+      "en": "Faroe Islands",
+      "ar": "جزر الفارو"
+    },
+    {
+      "en": "FIJI",
+      "ar": "فيجي"
+    },
+    {
+      "en": "FINLAND",
+      "ar": "فنلندا"
+    },
+    {
+      "en": "FRANCE",
+      "ar": "فرنسا"
+    },
+    {
+      "en": "France, Metropolitan",
+      "ar": "فرنسا (الحضرية)"
+    },
+    {
+      "en": "FRENCH GUIANA",
+      "ar": "غيانا الفرنسية"
+    },
+    {
+      "en": "FRENCH POLYNESIA",
+      "ar": "بولينيزيا الفرنسية"
+    },
+    {
+      "en": "French Southern Territories",
+      "ar": "الأراضي الجنوبية الفرنسية"
+    },
+    {
+      "en": "GABON",
+      "ar": "الجابون"
+    },
+    {
+      "en": "GAMBIA",
+      "ar": "غامبيا"
+    },
+    {
+      "en": "GEORGIA",
+      "ar": "جورجيا"
+    },
+    {
+      "en": "GERMANY",
+      "ar": "المانيا"
+    },
+    {
+      "en": "GHANA",
+      "ar": "غانا"
+    },
+    {
+      "en": "GIBRALTAR",
+      "ar": "جبل طارق"
+    },
+    {
+      "en": "GREECE",
+      "ar": "اليونان"
+    },
+    {
+      "en": "GREENLAND",
+      "ar": "جزر الراس الاخضر"
+    },
+    {
+      "en": "GRENADA",
+      "ar": "جرينادا"
+    },
+    {
+      "en": "GUADELOUPE",
+      "ar": "جوادالوب"
+    },
+    {
+      "en": "GUAM",
+      "ar": "جوام"
+    },
+    {
+      "en": "GUATEMALA",
+      "ar": "جواتيمالا"
+    },
+    {
+      "en": "GUINEA",
+      "ar": "غينيا"
+    },
+    {
+      "en": "GUINEA-BISSAU",
+      "ar": "غينيا – بيساو"
+    },
+    {
+      "en": "GUYANA",
+      "ar": "غيانا"
+    },
+    {
+      "en": "HAITI",
+      "ar": "هايتي"
+    },
+    {
+      "en": "Heard and Mc Donald Islands",
+      "ar": "جزر ماكدونالد وهيرد"
+    },
+    {
+      "en": "HOLY SEE (VATICAN)",
+      "ar": "الفاتيكان"
+    },
+    {
+      "en": "HONDURAS",
+      "ar": "هندوراس"
+    },
+    {
+      "en": "HONG KONG SPECIAL ADMINISTRATIVE REGION",
+      "ar": "هونج كونج"
+    },
+    {
+      "en": "HUNGARY",
+      "ar": "هنغاريا / المجر"
+    },
+    {
+      "en": "ICELAND",
+      "ar": "ايسلنده"
+    },
+    {
+      "en": "India",
+      "ar": "الهند"
+    },
+    {
+      "en": "INDONESIA",
+      "ar": "اندونيسيا"
+    },
+    {
+      "en": "Iran (Islamic Republic of)",
+      "ar": "ايران"
+    },
+    {
+      "en": "IRAQ",
+      "ar": "العراق"
+    },
+    {
+      "en": "IRELAND",
+      "ar": "ايرلندا"
+    },
+    {
+      "en": "ISRAEL",
+      "ar": "دولة إسرائيل"
+    },
+    {
+      "en": "ITALY",
+      "ar": "ايطاليا"
+    },
+    {
+      "en": "JAMAICA",
+      "ar": "جامايكا"
+    },
+    {
+      "en": "JAPAN",
+      "ar": "اليابان"
+    },
+    {
+      "en": "Jordan",
+      "ar": "المملكة الأردنية الهاشمية"
+    },
+    {
+      "en": "KAZAKHSTAN",
+      "ar": "كازاخستان"
+    },
+    {
+      "en": "KENYA",
+      "ar": "كينيا"
+    },
+    {
+      "en": "KIRIBATI",
+      "ar": "كيريباتي"
+    },
+    {
+      "en": "REPUBLIC OF KOREA",
+      "ar": "كوريا الجنوبية"
+    },
+    {
+      "en": "DEMOCRATIC PEOPLE'S REPUBLIC OF KOREA",
+      "ar": "كوريا الشمالية"
+    },
+    {
+      "en": "KUWAIT",
+      "ar": "الكويت"
+    },
+    {
+      "en": "KYRGYZSTAN",
+      "ar": "كرغستان"
+    },
+    {
+      "en": "LAOS PEOPLE'S DEMOCRATIC REPUBLIC",
+      "ar": "لاووس"
+    },
+    {
+      "en": "LATVIA",
+      "ar": "لاتفيا"
+    },
+    {
+      "en": "LEBANON",
+      "ar": "لبنان"
+    },
+    {
+      "en": "LESOTHO",
+      "ar": "ليسوتو"
+    },
+    {
+      "en": "LIBERIA",
+      "ar": "ليبيريا"
+    },
+    {
+      "en": "Libyan Arab Jamahiriya",
+      "ar": "ليبيا"
+    },
+    {
+      "en": "LIECHTENSTEIN",
+      "ar": "ليخنشتين"
+    },
+    {
+      "en": "LITHUANIA",
+      "ar": "ليتوانيا"
+    },
+    {
+      "en": "LUXEMBOURG",
+      "ar": "لوكسمبورج"
+    },
+    {
+      "en": "Macau",
+      "ar": "ماكاويا"
+    },
+    {
+      "en": "REPUBLIC OF MACEDONIA",
+      "ar": "مقدونيا"
+    },
+    {
+      "en": "MADAGASCAR",
+      "ar": "مدغشقر"
+    },
+    {
+      "en": "MALAWI",
+      "ar": "مالاويا"
+    },
+    {
+      "en": "MALAYSIA",
+      "ar": "ماليزيا"
+    },
+    {
+      "en": "MALDIVES",
+      "ar": "مالديفيا"
+    },
+    {
+      "en": "MALI",
+      "ar": "مالي"
+    },
+    {
+      "en": "MALTA",
+      "ar": "مالطا"
+    },
+    {
+      "en": "MARSHALL ISLANDS",
+      "ar": "جزر مارشال"
+    },
+    {
+      "en": "MARTINIQUE",
+      "ar": "مارتينيك"
+    },
+    {
+      "en": "MAURITANIA",
+      "ar": "موريتانيا"
+    },
+    {
+      "en": "MAURITIUS",
+      "ar": "موريشيوس"
+    },
+    {
+      "en": "MAYOTTE",
+      "ar": "مايوت"
+    },
+    {
+      "en": "MEXICO",
+      "ar": "المكسيك"
+    },
+    {
+      "en": "MICRONESIA (FEDERATED STATES OF)",
+      "ar": "مايكرونيزيا"
+    },
+    {
+      "en": "REPUBLIC OF MOLDOVA",
+      "ar": "مولدافيا"
+    },
+    {
+      "en": "MONACO",
+      "ar": "موناكو"
+    },
+    {
+      "en": "MONGOLIA",
+      "ar": "منغوليا"
+    },
+    {
+      "en": "MONTSERRAT",
+      "ar": "مونتسيرات"
+    },
+    {
+      "en": "MOROCCO",
+      "ar": "المغرب"
+    },
+    {
+      "en": "MOZAMBIQUE",
+      "ar": "موزمبيق"
+    },
+    {
+      "en": "MYANMAR",
+      "ar": "ماينمار (بورما)"
+    },
+    {
+      "en": "NAMIBIA",
+      "ar": "ناميبيا"
+    },
+    {
+      "en": "NAURU",
+      "ar": "نورو"
+    },
+    {
+      "en": "NEPAL",
+      "ar": "نيبال"
+    },
+    {
+      "en": "NETHERLANDS",
+      "ar": "هولندا"
+    },
+    {
+      "en": "Netherlands Antilles",
+      "ar": "الأنتيل الهولندية"
+    },
+    {
+      "en": "NEW CALEDONIA",
+      "ar": "كاليدونا الجديده"
+    },
+    {
+      "en": "NEW ZEALAND",
+      "ar": "نيوزيلاندا"
+    },
+    {
+      "en": "NICARAGUA",
+      "ar": "نيكاراجوا"
+    },
+    {
+      "en": "NIGER",
+      "ar": "النيجر"
+    },
+    {
+      "en": "NIGERIA",
+      "ar": "نيجيريا"
+    },
+    {
+      "en": "NIUE",
+      "ar": "نيوي"
+    },
+    {
+      "en": "NORFOLK ISLAND",
+      "ar": "جزيرة نورفولك"
+    },
+    {
+      "en": "NORTHERN MARIANA ISLANDS",
+      "ar": "جزر ماريانا"
+    },
+    {
+      "en": "NORWAY",
+      "ar": "النرويج"
+    },
+    {
+      "en": "OMAN",
+      "ar": "سلطنة عمان"
+    },
+    {
+      "en": "PAKISTAN",
+      "ar": "باكستان"
+    },
+    {
+      "en": "PALAU",
+      "ar": "بالاو"
+    },
+    {
+      "en": "State Of Palestine",
+      "ar": "دولة فلسطين"
+    },
+    {
+      "en": "PANAMA",
+      "ar": "بنما"
+    },
+    {
+      "en": "PAPUA NEW GUINEA",
+      "ar": "غينيا الجديدة"
+    },
+    {
+      "en": "PARAGUAY",
+      "ar": "باراجواي"
+    },
+    {
+      "en": "PERU",
+      "ar": "بيرو"
+    },
+    {
+      "en": "Philippines",
+      "ar": "الفلبين"
+    },
+    {
+      "en": "PITCAIRN",
+      "ar": "بيتكيرن"
+    },
+    {
+      "en": "POLAND",
+      "ar": "بولنده"
+    },
+    {
+      "en": "PORTUGAL",
+      "ar": "البرتغال"
+    },
+    {
+      "en": "PUERTO RICO",
+      "ar": "بورتوريكو"
+    },
+    {
+      "en": "QATAR",
+      "ar": "قطر"
+    },
+    {
+      "en": "REUNION",
+      "ar": "ريونيون"
+    },
+    {
+      "en": "ROMANIA",
+      "ar": "رومانيا"
+    },
+    {
+      "en": "RUSSIAN FEDERATION",
+      "ar": "الاتّحاد الروسي"
+    },
+    {
+      "en": "RWANDA",
+      "ar": "رواندا"
+    },
+    {
+      "en": "SAINT KITTS AND NEVIS",
+      "ar": "سانت كيتس- نافيس"
+    },
+    {
+      "en": "SAINT LUCIA",
+      "ar": "سانت لويسا"
+    },
+    {
+      "en": "Saint Vincent and the Grenadines",
+      "ar": "سانت فنسينت والجرينادينز"
+    },
+    {
+      "en": "SAMOA",
+      "ar": "ساموا"
+    },
+    {
+      "en": "SAN MARINO",
+      "ar": "سان مارينو"
+    },
+    {
+      "en": "SAO TOME AND PRINCIPE",
+      "ar": "ساو توم"
+    },
+    {
+      "en": "Saudi Arabia",
+      "ar": "السعوديه"
+    },
+    {
+      "en": "SENEGAL",
+      "ar": "السنغال"
+    },
+    {
+      "en": "SEYCHELLES",
+      "ar": "سيشل"
+    },
+    {
+      "en": "SIERRA LEONE",
+      "ar": "سيراليون"
+    },
+    {
+      "en": "SINGAPORE",
+      "ar": "سنغافوره"
+    },
+    {
+      "en": "Slovakia (Slovak Republic)",
+      "ar": "سلوفاكيا"
+    },
+    {
+      "en": "SLOVENIA",
+      "ar": "سلوفينيا"
+    },
+    {
+      "en": "SOLOMON ISLANDS",
+      "ar": "جزر سولومون"
+    },
+    {
+      "en": "SOMALIA",
+      "ar": "الصومال"
+    },
+    {
+      "en": "SOUTH AFRICA",
+      "ar": "جنوب افريقيا"
+    },
+    {
+      "en": "SPAIN",
+      "ar": "اسبانيا"
+    },
+    {
+      "en": "Sri Lanka",
+      "ar": "سيرلانكا"
+    },
+    {
+      "en": "SAINT HELENA",
+      "ar": "سانت هلينا"
+    },
+    {
+      "en": "St. Pierre and Miquelon",
+      "ar": "سان بيار وميكلون"
+    },
+    {
+      "en": "SUDAN",
+      "ar": "السودان"
+    },
+    {
+      "en": "SURINAME",
+      "ar": "سورينام"
+    },
+    {
+      "en": "SVALBARD ISLANDS",
+      "ar": "سفالبارد وجان مايين"
+    },
+    {
+      "en": "ESWATINI",
+      "ar": "إسواتيني"
+    },
+    {
+      "en": "SWEDEN",
+      "ar": "السويد"
+    },
+    {
+      "en": "SWITZERLAND",
+      "ar": "سويسرا"
+    },
+    {
+      "en": "SYRIAN ARAB REPUBLIC",
+      "ar": "سوريا"
+    },
+    {
+      "en": "TAIWAN, PROVINCE OF CHINA[A]",
+      "ar": "تايوان"
+    },
+    {
+      "en": "TAJIKISTAN",
+      "ar": "طاجكستان"
+    },
+    {
+      "en": "UNITED REPUBLIC OF TANZANIA",
+      "ar": "تنزانيا"
+    },
+    {
+      "en": "THAILAND",
+      "ar": "تايلاند"
+    },
+    {
+      "en": "TOGO",
+      "ar": "توجو"
+    },
+    {
+      "en": "TOKELAU",
+      "ar": "توكلاو"
+    },
+    {
+      "en": "TONGA",
+      "ar": "تونجا"
+    },
+    {
+      "en": "TRINIDAD AND TOBAGO",
+      "ar": "ترينيداد"
+    },
+    {
+      "en": "TUNISIA",
+      "ar": "تونس"
+    },
+    {
+      "en": "Turkey",
+      "ar": "تركيا"
+    },
+    {
+      "en": "TURKMENISTAN",
+      "ar": "تركمانستان"
+    },
+    {
+      "en": "TURKS AND CAICOS ISLANDS",
+      "ar": "جزر توركس وكايكوس"
+    },
+    {
+      "en": "TUVALU",
+      "ar": "توفالو"
+    },
+    {
+      "en": "UGANDA",
+      "ar": "اوغندا"
+    },
+    {
+      "en": "UKRAINE",
+      "ar": "اوكرانيا"
+    },
+    {
+      "en": "United Arab Emirates",
+      "ar": "الإمارات العربية المتحدة"
+    },
+    {
+      "en": "UNITED KINGDOM (UK)",
+      "ar": "بريطانيا"
+    },
+    {
+      "en": "United States Minor Outlying I",
+      "ar": "الجزر النائية الأميركية"
+    },
+    {
+      "en": "United States of America",
+      "ar": "الولايات المتحدة الاميريكية"
+    },
+    {
+      "en": "URUGUAY",
+      "ar": "اوراجواي"
+    },
+    {
+      "en": "UZBEKISTAN",
+      "ar": "اوزبكستان"
+    },
+    {
+      "en": "VANUATU",
+      "ar": "فانواتو"
+    },
+    {
+      "en": "VENEZUELA",
+      "ar": "فنزويلا"
+    },
+    {
+      "en": "VIET NAM",
+      "ar": "فيتنام"
+    },
+    {
+      "en": "BRITISH VIRGIN ISLANDS",
+      "ar": "جزر فيرجين البريطانية"
+    },
+    {
+      "en": "UNITED STATES VIRGIN ISLANDS",
+      "ar": "جزر فيرجين الأميركية"
+    },
+    {
+      "en": "WALLIS AND FUTUNA",
+      "ar": "ويليس وفوتونا"
+    },
+    {
+      "en": "WESTERN  SAHARA REGION",
+      "ar": "الصحراء الغربية"
+    },
+    {
+      "en": "YEMEN",
+      "ar": "اليمن"
+    },
+    {
+      "en": "Yugoslavia",
+      "ar": "يوغوسلافيا"
+    },
+    {
+      "en": "ZAMBIA",
+      "ar": "زامبيا"
+    },
+    {
+      "en": "ZIMBABWE",
+      "ar": "زيمبابوي"
+    },
+    {
+      "en": "Unknown",
+      "ar": "غير معرف"
+    },
+    {
+      "en": "Montenegro",
+      "ar": "الجبل الأسود - مونتينيغرو"
+    },
+    {
+      "en": "South Sudan",
+      "ar": "جنوب السودان"
+    },
+    {
+      "en": "Serbia",
+      "ar": "صربيا"
+    }
+  ]
+}
